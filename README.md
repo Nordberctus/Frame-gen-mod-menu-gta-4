@@ -1,2 +1,2 @@
-Fala pessoal este modpack foi criado para ajudar quem quiser jogar gta iv com uma lata seca 
-Espero que ajude :) 
+-Este modpack foi criado para ajudar quem quiser jogar gta iv
+-A versão do jogo é a Gta iv complete edition
